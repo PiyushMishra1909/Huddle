@@ -1,0 +1,73 @@
+:root {
+    --bg: #101525;
+    --secondary: #202A42;
+    --accent: #818CF8;
+    --text: #F5F6FF;
+    --muted: #A5AEC5;
+}
+
+body {
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: 'Poppins', sans-serif;
+
+    background-image:
+        radial-gradient(circle at top,
+            rgba(129, 140, 248, 0.12),
+            transparent 60%),
+        linear-gradient(to right,
+            rgba(165, 174, 197, 0.05) 1px,
+            transparent 1px),
+        linear-gradient(to bottom,
+            rgba(165, 174, 197, 0.05) 1px,
+            transparent 1px);
+
+    background-size: 100% 100%, 36px 36px, 36px 36px;
+    background-attachment: fixed;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    justify-content: center;
+}
+
+h1 {
+    color: var(--text);
+    font-size: 48px;
+    font-weight: 700;
+    letter-spacing: -1px;
+}
+
+a {
+    text-decoration: none;
+    font-family: 'Poppins', sans-serif;
+    color: var(--accent);
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: var(--text);
+}
+
+button:hover a {
+    color: var(--bg);
+}
+
+button {
+    background-color: transparent;
+    color: var(--accent);
+    border: 1.5px solid var(--accent);
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background-color: var(--accent);
+    color: var(--bg);
+    box-shadow: 0 0 18px rgba(129, 140, 248, 0.2);
+}
